@@ -16,12 +16,12 @@
 - **V-Sync** - Enables or disables Vsync: (0) off, (1) on.
 - **Internal Resolution** - Added the option to set the internal resolution without it affecting the window resolution, useful for supersampling and downscaling.
 - **Scaling Filter** -  Sets the internal resolution scaling filter.
-- **Max Frame Rate** - Frame rate cap: (0) uncapped, (1) the rate the display is running at.
+- **Max Frame Rate** - Frame rate cap: (0) uncapped, (1) the rate the display is running at, or a limit from 10 to 1000 FPS.
 
 ### Graphics
-- **Anisotropic Filtering** - Forces the selected AF level, range: 2 to 16.
+- **Anisotropic Filtering** - Forces the selected AF level: (0) default, range: 2 to 16.
 - **LOD Distance** - Multiplies the distance at which meshes drop to a lower LOD and at which they stop drawing altogether: (0) default, (1) 2x, (2) 4x, (3) 8x.
-- **Shadow Map Size** - Sets the shadow map resolution per cascade: (0) default, range: 256 - 4096
+- **Shadow Map Size** - Sets the shadow map resolution per cascade, rounded up to a power of two: (0) default, range: 256 - 4096
 
 ### Gameplay
 - **No Detection Indicator** - Removes the detection indicator.
@@ -45,7 +45,7 @@
 
 ### General
 - **Skip Intro** - Skips the publisher logo, the intro movie and the "press start" screen, booting straight to the main menu.
-- **Skip Press Any Key** - Skips the "press any key" prompt.
+- **Skip Press Any Key** - Skips the "press any key" prompt after a level has loaded.
 
 ### Fixes
 - Fixed an issue where HUD elements wouldn't scale properly at higher resolutions.
